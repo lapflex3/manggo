@@ -1,0 +1,6 @@
+{
+  "name": "Mango Stream Player & AI Explorer",
+  "description": "A powerful live stream player with integrated Gemini AI capabilities for content analysis, image/video generation, and real-time interaction.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["AI Chat", "Image Generation", "Video Generation", "Music Generation", "Live Stream Playback"]
+}
